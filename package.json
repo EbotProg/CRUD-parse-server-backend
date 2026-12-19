@@ -13,7 +13,10 @@
   },
   "overrides": {
     "@fastify/busboy": "3.2.1",
-    "follow-redirects": "1.16.2"
+    "follow-redirects": "1.16.2",
+    "mongodb": "7.8.0",
+    "websocket-driver": "0.8.3",
+    "ws": "8.23.0"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

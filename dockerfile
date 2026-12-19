@@ -31,6 +31,8 @@ RUN npm prune --omit=dev
 ############################################################
 FROM node:jod-alpine AS release
 
+RUN apk upgrade --no-cache
+
 WORKDIR /parse-server
 
 # npm is not needed at runtime (the app starts with node) and carries vulnerabilities
